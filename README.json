@@ -15,11 +15,11 @@
             "id": 13584262,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-21T23:04:13Z",
+            "last_commit": "2026-11-28T18:50:35Z",
             "open_issues": 88,
             "owner": "webtorrent",
             "repo": "webtorrent",
-            "stars": 31484,
+            "stars": 31485,
             "topics": [
               "bittorrent",
               "browser",
@@ -51,7 +51,7 @@
             "open_issues": 316,
             "owner": "amark",
             "repo": "gun",
-            "stars": 19169,
+            "stars": 19168,
             "topics": [
               "artificial-intelligence",
               "big-data",
@@ -118,7 +118,7 @@
             "open_issues": 140,
             "owner": "mafintosh",
             "repo": "peerflix",
-            "stars": 6268,
+            "stars": 6269,
             "topics": []
           },
           "first_seen": "2026-08-28T05:29:44.103Z"
@@ -560,7 +560,7 @@
             "open_issues": 14,
             "owner": "elpheria",
             "repo": "rpc-websockets",
-            "stars": 626,
+            "stars": 627,
             "topics": [
               "aws",
               "chat",
@@ -710,7 +710,7 @@
             "open_issues": 38,
             "owner": "mafintosh",
             "repo": "dns-packet",
-            "stars": 218,
+            "stars": 219,
             "topics": []
           },
           "first_seen": "2026-08-28T05:29:44.103Z"
@@ -1095,7 +1095,7 @@
             "open_issues": 53,
             "owner": "watson",
             "repo": "bonjour",
-            "stars": 654,
+            "stars": 655,
             "topics": []
           },
           "first_seen": "2026-08-28T05:29:44.103Z"
@@ -1116,7 +1116,7 @@
             "open_issues": 20,
             "owner": "mafintosh",
             "repo": "multicast-dns",
-            "stars": 530,
+            "stars": 531,
             "topics": []
           },
           "first_seen": "2026-08-28T05:29:44.103Z"
@@ -1347,7 +1347,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:22:17.746Z",
+    "last_updated": "2026-11-29T02:21:05.906Z",
     "original_repository_info": {
       "archived": false,
       "description": "A :tophat: list of network layer resources written pure JS.",
